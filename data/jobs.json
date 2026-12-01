@@ -1,5 +1,137 @@
 [
   {
+    "id": "lv_417ddc5e-4662-40d3-8c48-bdff2567d853",
+    "title": "Driver - Company Car Provided Pahrump, Nevada",
+    "company": "TSMG",
+    "location": "Pahrump, NV",
+    "link": "https://jobs.lever.co/tsmg/417ddc5e-4662-40d3-8c48-bdff2567d853",
+    "found_at": "2026-12-01T13:32:28.507660+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_09ca36c6-1251-4984-90f2-f681b8c87475",
+    "title": "Driver - Company Car Provided Las Vegas, Nevada",
+    "company": "TSMG",
+    "location": "Las Vegas, NV",
+    "link": "https://jobs.lever.co/tsmg/09ca36c6-1251-4984-90f2-f681b8c87475",
+    "found_at": "2026-12-01T13:32:28.507648+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_db4100c1-6e8d-4363-9e62-0b0c52f1d518",
+    "title": "Driver - Company Car Provided Henderson, Nevada",
+    "company": "TSMG",
+    "location": "Henderson, NV",
+    "link": "https://jobs.lever.co/tsmg/db4100c1-6e8d-4363-9e62-0b0c52f1d518",
+    "found_at": "2026-12-01T13:32:28.507625+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_ed48ffa9-1a42-41af-8621-81d7ee5ee83a",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Osawatomie, KS",
+    "link": "https://jobs.lever.co/tsmg/ed48ffa9-1a42-41af-8621-81d7ee5ee83a",
+    "found_at": "2026-12-01T13:32:28.507599+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_b3cc54aa-770e-4c5d-ac2e-039c787c2fed",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Minneapolis, MN",
+    "link": "https://jobs.lever.co/tsmg/b3cc54aa-770e-4c5d-ac2e-039c787c2fed",
+    "found_at": "2026-12-01T13:32:28.507544+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_a09ff188-674c-4c08-8070-753f6655a38c",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Charleston, SC",
+    "link": "https://jobs.lever.co/tsmg/a09ff188-674c-4c08-8070-753f6655a38c",
+    "found_at": "2026-12-01T13:32:28.507519+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_918f689d-59a8-46c6-a049-c3c27a76f8ec",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Fredericksburg, TX",
+    "link": "https://jobs.lever.co/tsmg/918f689d-59a8-46c6-a049-c3c27a76f8ec",
+    "found_at": "2026-12-01T13:32:28.507507+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_67bed80f-6abc-4299-9405-7bc450ac874e",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Bolivar, MO",
+    "link": "https://jobs.lever.co/tsmg/67bed80f-6abc-4299-9405-7bc450ac874e",
+    "found_at": "2026-12-01T13:32:28.507464+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_3b5fe7aa-4584-43f6-b662-c728d846dea5",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Llano, TX",
+    "link": "https://jobs.lever.co/tsmg/3b5fe7aa-4584-43f6-b662-c728d846dea5",
+    "found_at": "2026-12-01T13:32:28.507424+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_27a6700f-f2d8-4522-9a7c-be29a7007dd7",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Stockton, CA",
+    "link": "https://jobs.lever.co/tsmg/27a6700f-f2d8-4522-9a7c-be29a7007dd7",
+    "found_at": "2026-12-01T13:32:28.507405+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_20fd9fc2-b73d-4711-969a-e6dc9431c6ff",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Lubbock, TX",
+    "link": "https://jobs.lever.co/tsmg/20fd9fc2-b73d-4711-969a-e6dc9431c6ff",
+    "found_at": "2026-12-01T13:32:28.507382+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
+    "id": "lv_1d9ed46e-c9b6-4c43-b3fe-203c602ef3cf",
+    "title": "Driver - Company Car Provided",
+    "company": "TSMG",
+    "location": "Augusta, GA",
+    "link": "https://jobs.lever.co/tsmg/1d9ed46e-c9b6-4c43-b3fe-203c602ef3cf",
+    "found_at": "2026-12-01T13:32:28.507367+00:00",
+    "tailored_resume": null,
+    "key_changes": [],
+    "gap_flags": []
+  },
+  {
     "id": "lv_28f74777-50fe-42e7-974e-8721e9c8232a",
     "title": "VP, Engineering - Data Center Design - Remote (San Francisco Bay Area)",
     "company": "Jobgether (India remote roles, many partner companies)",
